@@ -37,4 +37,4 @@ Le seuillage doux avec BayesShrink obtient le meilleur PSNR dans les 9 configura
 (3 images × 3 niveaux de bruit), devant un filtre de Fourier dont la fréquence de coupure
 est pourtant réglée de façon optimale en connaissant l'image propre.
 Exemple (Cameraman, σ = 20) : 28,20 dB pour BayesShrink doux contre 27,96 dB pour Fourier gaussien,
-à partir d'une image bruitée à 22,12 dB.# debruitage_ondelettes
+à partir d'une image bruitée à 22,12 dB.
